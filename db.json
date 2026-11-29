@@ -1,0 +1,119 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Demo User",
+      "email": "demo@demo.com",
+      "password": "123456"
+    },
+    {
+      "name": "test",
+      "email": "test@test.com",
+      "password": "123456",
+      "id": 2
+    }
+  ],
+  "expenses": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Rent",
+      "amount": 500,
+      "category": "Housing",
+      "date": "2026-11-01",
+      "recurring": true
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Groceries",
+      "amount": 120,
+      "category": "Food",
+      "date": "2026-11-05",
+      "recurring": false
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "title": "Metro card",
+      "amount": 30,
+      "category": "Transport",
+      "date": "2026-11-07",
+      "recurring": true
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "title": "Cinema",
+      "amount": 25,
+      "category": "Entertainment",
+      "date": "2026-10-20",
+      "recurring": false
+    },
+    {
+      "title": "Gym",
+      "amount": 50,
+      "category": "Health",
+      "date": "2026-09-10",
+      "recurring": true,
+      "userId": 1,
+      "id": 5
+    }
+  ],
+  "incomes": [
+    {
+      "id": 1,
+      "userId": 1,
+      "source": "Salary",
+      "amount": 1500,
+      "date": "2026-11-01"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "source": "Freelance",
+      "amount": 300,
+      "date": "2026-10-15"
+    }
+  ],
+  "budgets": [
+    {
+      "id": 1,
+      "userId": 1,
+      "month": "2026-11",
+      "category": "Food",
+      "limit": 200
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "month": "2026-11",
+      "category": "Entertainment",
+      "limit": 50
+    },
+    {
+      "category": "Health",
+      "limit": 40,
+      "month": "2026-11",
+      "userId": 1,
+      "id": 5
+    },
+    {
+      "category": "Health",
+      "limit": 40,
+      "month": "2026-12",
+      "userId": 1,
+      "id": 6
+    }
+  ],
+  "goals": [
+    {
+      "id": 1,
+      "userId": 1,
+      "name": "Vacation",
+      "target": 2000,
+      "saved": 2000,
+      "deadline": "2027-06-01"
+    }
+  ]
+}
